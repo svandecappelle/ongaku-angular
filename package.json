@@ -45,7 +45,7 @@
     "pg": "^8.23.1",
     "progress": "^2.0.3",
     "redis": "^6.3.0",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "semver-sort": "^1.0.0",
     "sequelize": "^6.37.8",
     "serve-favicon": "^2.5.1",
